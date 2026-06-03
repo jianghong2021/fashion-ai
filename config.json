@@ -1,0 +1,26 @@
+{
+  "routes": [
+    {
+      "path": "/",
+      "src": "src/pages/HomePage.tsx"
+    },
+    {
+      "path": "/try-on",
+      "src": "src/pages/TryOnPage.tsx"
+    },
+    {
+      "path": "/try-makeup",
+      "src": "src/pages/TryMakeupPage.tsx"
+    },
+    {
+      "path": "/profile",
+      "src": "src/pages/ProfilePage.tsx"
+    }
+  ],
+  "components": [
+    {
+      "name": "BottomNav",
+      "src": "src/components/BottomNav.tsx"
+    }
+  ]
+}
